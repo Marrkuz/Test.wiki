@@ -20,5 +20,8 @@
 * Status på leads. ex. inte kontaktad - kontaktad - väntar svar - hanterad. 
 
 
-![image](https://github.com/Marrkuz/Test/assets/117740030/9c36416f-da1c-49ca-8e33-bf0f8da16f96)
+[Klicka här](https://github.com/Marrkuz/Test/assets/117740030/9c36416f-da1c-49ca-8e33-bf0f8da16f96)
+
+![image](https://github.com/Marrkuz/Test/assets/117740030/81b915e2-606b-4406-944e-d4b281d0ac55)
+
 
